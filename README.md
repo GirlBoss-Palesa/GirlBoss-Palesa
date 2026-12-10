@@ -1,4 +1,3 @@
-```markdown
 # 👩🏽‍💻 Hi, I'm Palesa Tladi!
 
 ### Computer Science | Software Engineering | Data Science | Cybersecurity
