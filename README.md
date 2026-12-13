@@ -104,6 +104,23 @@ A database-driven application developed using C# and Microsoft SQL Server.
 - Database design and management.
 - System analysis and modelling.
 
+## 🎓 Education
+
+**University of Pretoria**  
+BSc Honours in Computer Science | 2026–Present  
+Current GPA: 80%
+
+**North-West University**  
+BSc Information Technology | 2025  
+Final GPA: 77% | Six distinctions
+
+## 💼 Professional Experience
+
+**Astron Energy Refinery**  
+Graduate Intern – Data and Reporting Analyst | 2025
+
+Worked with operational and compliance data, developed Python and SQL automation scripts, performed data validation and created Excel and Power BI dashboards to support reporting and decision-making.
+
 
 ## 🤝 Let's Connect!
 
