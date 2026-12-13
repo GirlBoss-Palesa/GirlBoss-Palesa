@@ -106,4 +106,4 @@ I'm always interested in connecting with developers, technology professionals an
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Palesa_Tladi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/palesa-tladi-3b16432a1)
 
 ⭐ Feel free to explore my repositories and follow my journey as I continue learning and building!
-```
+
