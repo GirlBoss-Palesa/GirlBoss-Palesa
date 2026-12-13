@@ -130,3 +130,41 @@ I'm always interested in connecting with developers, technology professionals an
 
 ⭐ Feel free to explore my repositories and follow my journey as I continue learning and building!
 
+## Technical Skills 🛠️
+
+**Programming Languages:**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" title="C#" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuresqldatabase/azuresqldatabase-original.svg" alt="SQL" title="SQL" width="45" height="45"/>
+</p>
+
+**Data Science & Artificial Intelligence:**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" title="Scikit-learn" width="45" height="45"/>&nbsp;
+  <img src="https://logotyp.us/file/power-bi.svg" alt="Power BI" title="Power BI" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/googlecolab" alt="Google Colab" title="Google Colab" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/streamlit" alt="Streamlit" title="Streamlit" width="45" height="45"/>
+</p>
+
+**Cybersecurity & Digital Forensics:**
+
+<p>
+  <img src="https://cdn.simpleicons.org/kalilinux" alt="Kali Linux" title="Kali Linux" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/wireshark" alt="Wireshark" title="Wireshark" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/metasploit" alt="Metasploit" title="Metasploit" width="45" height="45"/>&nbsp;
+  <img src="https://nmap.org/images/sitelogo.png" alt="Nmap" title="Nmap" height="45"/>
+</p>
+
+**Databases & Development Tools:**
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/github/white" alt="GitHub" title="GitHub" width="45" height="45"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/diagramsdotnet" alt="draw.io" title="draw.io" width="45" height="45"/>
+</p>
+
