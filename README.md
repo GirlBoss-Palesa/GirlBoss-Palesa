@@ -13,11 +13,9 @@
 
 I'm a Computer Science Honours student at the University of Pretoria, with a BSc in Information Technology from North-West University.
 
-I have a strong interest in the intersection of **Software Engineering, Artificial Intelligence, Data Analytics and Cybersecurity**. I enjoy understanding complex problems, developing practical technology solutions and exploring how intelligent systems can improve the way organisations operate.
+I am interested in developing software, applying machine learning to real-world problems, and understanding how technology can be secured.
 
-My experience as a Graduate Intern at Astron Energy exposed me to enterprise data environments, process automation, reporting and collaboration with technical teams and stakeholders.
-
-I'm particularly interested in building secure, intelligent and data-driven applications while continuously expanding my technical knowledge.
+My experience combines professional data analysis and reporting with academic projects in software development, artificial intelligence, network security and digital forensics.
 
 - 🎓 BSc Honours in Computer Science – University of Pretoria
 - 💻 Background in Information Technology and software development
